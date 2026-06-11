@@ -1,3 +1,7 @@
+# 개인 파일
+*.pdf
+profile-photo.jpg
+
 # OS 생성 파일
 .DS_Store
 Thumbs.db
